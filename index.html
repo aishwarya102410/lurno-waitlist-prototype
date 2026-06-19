@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lurno Waitlist Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" data-link>
+          <span class="brand-mark">L</span>
+          <span>Lurno</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#about" data-home-anchor>About</a>
+          <a href="#how" data-home-anchor>How it works</a>
+          <a href="#benefits" data-home-anchor>Benefits</a>
+          <a href="#faq" data-home-anchor>FAQ</a>
+        </nav>
+        <div class="topbar-actions">
+          <a class="button button-ghost" href="#student" data-link>Student</a>
+          <a class="button button-primary" href="#tutor" data-link>Tutor</a>
+        </div>
+      </header>
+
+      <main>
+        <section id="home-page" class="page active" data-page="home">
+          <section class="hero">
+            <div class="hero-copy reveal">
+              <div class="eyebrow">Early access waitlist</div>
+              <h1>Learn From Students Who Have Already Mastered Your Syllabus.</h1>
+              <p>
+                Lurno connects younger students with verified senior student tutors
+                who recently studied the same syllabus, so support feels relatable,
+                approachable, and personalized from the first session.
+              </p>
+              <div class="hero-actions">
+                <a class="button button-primary button-large" href="#student" data-link>Join Student Waitlist</a>
+                <a class="button button-secondary button-large" href="#tutor" data-link>Become a Tutor</a>
+              </div>
+              <div class="trust-row" aria-label="Trust indicators">
+                <span>Verified senior students</span>
+                <span>Parent-friendly updates</span>
+                <span>One-on-one learning</span>
+              </div>
+            </div>
+            <div class="hero-panel reveal delay-1" aria-label="Lurno product preview">
+              <div class="mock-window">
+                <div class="mock-top">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="lesson-card">
+                  <div>
+                    <p class="mini-label">Today at 6:00 PM</p>
+                    <h3>Grade 10 Algebra With a Senior Mentor</h3>
+                  </div>
+                  <span class="status-pill">Matched</span>
+                </div>
+                <div class="progress-block">
+                  <div class="progress-head">
+                    <span>Concept clarity</span>
+                    <strong>82%</strong>
+                  </div>
+                  <div class="progress-track"><span style="width: 82%"></span></div>
+                </div>
+                <div class="mentor-row">
+                  <div class="avatar">AK</div>
+                  <div>
+                    <strong>Aanya K.</strong>
+                    <p>Grade 12 mentor, recently mastered this syllabus</p>
+                  </div>
+                </div>
+                <div class="insight-grid">
+                  <div><strong>1:1</strong><span>personal support</span></div>
+                  <div><strong>92%</strong><span>mentor exam score</span></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="about" class="section split reveal">
+            <div>
+              <div class="section-kicker">About Lurno</div>
+              <h2>Peer-to-peer learning from mentors who recently stood where you are.</h2>
+            </div>
+            <p>
+              Lurno is a peer-to-peer tutoring marketplace where verified senior students help younger learners understand the same subjects and syllabus they recently mastered. It is designed to make academic support more relatable, affordable, and confidence-building for students, while still feeling trustworthy for parents.
+            </p>
+          </section>
+
+          <section id="how" class="section reveal">
+            <div class="section-heading">
+              <div class="section-kicker">How it works</div>
+              <h2>A simple path from early access to relatable academic support.</h2>
+            </div>
+            <div class="steps">
+              <article>
+                <span>01</span>
+                <h3>Join the waitlist</h3>
+                <p>Students and senior student tutors share the basics so Lurno can prepare launch access.</p>
+              </article>
+              <article>
+                <span>02</span>
+                <h3>Get matched thoughtfully</h3>
+                <p>Students are matched with verified senior student tutors who recently succeeded in similar subjects.</p>
+              </article>
+              <article>
+                <span>03</span>
+                <h3>Start one-on-one sessions</h3>
+                <p>Personalized learning sessions begin after launch, with support that feels clear and approachable.</p>
+              </article>
+            </div>
+          </section>
+
+          <section id="benefits" class="section benefit-band reveal">
+            <div class="section-heading">
+              <div class="section-kicker">Benefits</div>
+              <h2>Support that feels closer to how students actually learn.</h2>
+            </div>
+            <div class="benefits">
+              <article>
+                <div class="icon">1</div>
+                <h3>Recently mastered subjects</h3>
+                <p>Learn from senior students who have just succeeded in the same classes, chapters, and exam patterns.</p>
+              </article>
+              <article>
+                <div class="icon">2</div>
+                <h3>More relatable explanations</h3>
+                <p>Student mentors can explain tricky concepts in a way that feels less formal and easier to ask about.</p>
+              </article>
+              <article>
+                <div class="icon">3</div>
+                <h3>Affordable confidence</h3>
+                <p>Personalized academic support pairs subject help with mentorship that builds clarity and self-belief.</p>
+              </article>
+            </div>
+          </section>
+
+          <section id="faq" class="section faq reveal">
+            <div class="section-heading">
+              <div class="section-kicker">FAQ</div>
+              <h2>What early users may want to know.</h2>
+            </div>
+            <div class="faq-list">
+              <details open>
+                <summary>Is Lurno live yet?</summary>
+                <p>No. This prototype visualizes the pre-launch waitlist experience only.</p>
+              </details>
+              <details>
+                <summary>Who can join the student waitlist?</summary>
+                <p>Younger students can register interest and share the subjects where they want help from senior student mentors.</p>
+              </details>
+              <details>
+                <summary>Who can become a tutor?</summary>
+                <p>Senior students and college learners who recently mastered school subjects can express interest through the tutor waitlist.</p>
+              </details>
+              <details>
+                <summary>How is Lurno different from traditional tutoring?</summary>
+                <p>Lurno focuses on peer-to-peer learning: younger students learn from verified senior students who recently studied the same syllabus.</p>
+              </details>
+              <details>
+                <summary>Does this prototype submit real data?</summary>
+                <p>No. The forms show success states and a confirmation page without a backend.</p>
+              </details>
+            </div>
+          </section>
+
+          <section class="final-cta reveal">
+            <div>
+              <div class="section-kicker">Early access</div>
+              <h2>Join the waitlist for peer-to-peer academic support that feels relatable from day one.</h2>
+            </div>
+            <div class="hero-actions">
+              <a class="button button-primary button-large" href="#student" data-link>Join Student Waitlist</a>
+              <a class="button button-secondary button-large" href="#tutor" data-link>Become a Tutor</a>
+            </div>
+          </section>
+        </section>
+
+        <section id="student-page" class="page" data-page="student">
+          <div class="form-layout">
+            <div class="form-intro reveal">
+              <a class="back-link" href="#home" data-link>&larr; Back to Home</a>
+              <div class="section-kicker">Student waitlist</div>
+              <h1>Get early access to senior student mentors.</h1>
+              <p>Tell us your grade and the subjects where you would like support from someone who has recently been there.</p>
+              <div class="mini-proof">
+                <span>Verified student mentors</span>
+                <span>Same-syllabus support</span>
+                <span>Personalized help</span>
+              </div>
+            </div>
+            <form class="waitlist-form reveal delay-1" data-form="student">
+              <label>Full Name <input name="name" type="text" placeholder="Riya Sharma" required /></label>
+              <label>Email <input name="email" type="email" placeholder="riya@example.com" required /></label>
+              <label>Grade/Class <input name="grade" type="text" placeholder="Grade 10" required /></label>
+              <label>Subjects needing help <textarea name="subjects" placeholder="Algebra, Physics, English writing" required></textarea></label>
+              <button class="button button-primary button-large" type="submit">Join Student Waitlist</button>
+              <p class="form-note">Additional details will be collected after launch. Prototype only; no real submission or account is created.</p>
+              <div class="success-message" role="status" aria-live="polite">You are on the student waitlist. Redirecting to confirmation...</div>
+            </form>
+          </div>
+        </section>
+
+        <section id="tutor-page" class="page" data-page="tutor">
+          <div class="form-layout">
+            <div class="form-intro reveal">
+              <a class="back-link" href="#home" data-link>&larr; Back to Home</a>
+              <div class="section-kicker">Tutor waitlist</div>
+              <h1>Become a senior student mentor on Lurno.</h1>
+              <p>Share the subjects you can teach and join the early group of students helping younger learners master what you recently completed.</p>
+              <div class="mini-proof">
+                <span>Peer-to-peer teaching</span>
+                <span>Verified mentor profile</span>
+                <span>Early launch access</span>
+              </div>
+            </div>
+            <form class="waitlist-form reveal delay-1" data-form="tutor">
+              <label>Full Name <input name="name" type="text" placeholder="Arjun Mehta" required /></label>
+              <label>Email <input name="email" type="email" placeholder="arjun@example.com" required /></label>
+              <label>Current Grade/Class or College <input name="level" type="text" placeholder="B.Sc. Mathematics, Year 2" required /></label>
+              <label>Subjects you can teach <textarea name="teach" placeholder="Mathematics, Chemistry, SAT preparation" required></textarea></label>
+              <button class="button button-primary button-large" type="submit">Become a Tutor</button>
+              <p class="form-note">Academic achievements and verification details will be collected after launch. Prototype only; no real submission or account is created.</p>
+              <div class="success-message" role="status" aria-live="polite">Your tutor interest is recorded. Redirecting to confirmation...</div>
+            </form>
+          </div>
+        </section>
+
+        <section id="thanks-page" class="page" data-page="thanks">
+          <div class="thank-you reveal">
+            <div class="success-orb">OK</div>
+            <div class="section-kicker">Registration received</div>
+            <h1>Thank you for joining Lurno's early access list.</h1>
+            <p id="thank-you-copy">We will share launch updates and next steps for Lurno's peer-to-peer learning marketplace.</p>
+            <div class="hero-actions centered">
+              <a class="button button-primary button-large" href="#home" data-link>Return Home</a>
+              <a class="button button-secondary button-large" href="#student" data-link>Add Student</a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
